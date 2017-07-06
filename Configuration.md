@@ -1,1 +1,1 @@
-Under Construction
+ServiceWatcher reads all the configuration from a property file. The property file contains all the services that ServiceWatcher will monitor as well as other parameters that are essential for the overall functionality of the program. In the folowing table you can find all the supported parameters that can be set in the property file.
