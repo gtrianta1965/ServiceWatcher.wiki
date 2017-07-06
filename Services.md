@@ -1,1 +1,1 @@
-### # The following table summarizes all the services that are currently supported by ServiceWatcher
+The following table summarizes all the services that are currently supported by ServiceWatcher
