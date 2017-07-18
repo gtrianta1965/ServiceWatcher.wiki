@@ -14,6 +14,7 @@ There are several _types*_ of services that currently are supported by ServiceWa
   * Database
   * Socket
   * LDAP
+  * SFTP
 
 The basic functionallity of the application is described below:  
 From a config.property file several links of services are uploaded to the application in order to check their  
