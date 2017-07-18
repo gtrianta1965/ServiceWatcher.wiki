@@ -1,1 +1,81 @@
-ServiceWatcher reads all the configuration from a property file. The property file contains all the services that ServiceWatcher will monitor as well as other parameters that are essential for the overall functionality of the program. In the following table you can find all the supported parameters that can be set in the property file.
+# Configuration Intro
+Service Watcher reads all the configuration from a property file. The property file contains all the services that Service Watcher will monitor as well as other parameters that are essential for the overall functionality of the program. In the following table you can find all the supported parameters that can be set in the property file.
+
+***
+## Static Properties
+_**`concurrentThreads`**_    (default = 5)
+
+  Is the number of concurrent service checks that can run at the same time while Service Watcher is running.
+
+***
+
+_**`httpResponseTimeout`**_    (default = 5000 milliseconds)
+
+  Is the timeout interval for all HTTP requests (in milliseconds), if this interval has passed since the HTTP request has been send the service is marked as failed.
+
+***
+
+_**`socketDieInterval`**_    (default = 5000 milliseconds)
+
+  Is the timeout interval for all socket binds (in milliseconds), if this interval has passed since the socket bind request has been send the service is marked as failed.
+
+***
+
+_**`sendMailUpdates`**_    (default = false)
+
+  If this property is `true`, it enables the send e-mail updates feature where Service Watcher sends an e-mail based on an HTML template named `report_template.html` witch includes a log of the results.
+
+_**NOTE:**_ in order for this feature to work these static properties must be set: `smtpHost`, `smtpPort`, `smtpUsername`, `smtpPassword`.
+
+***
+
+_**`smtpHost`**_    (default = smtp.gmail.com)
+
+  Is the SMTP server where the mail is going to be send through using Java Mail 1.4.7.
+
+***
+
+_**`smtpPort`**_    (default = 465)
+
+  Is the port where the SMTP protocol is going to connect to the SMTP server.
+
+***
+
+_**`smtpUsername`**_    (default = "")
+
+  Is the username for the SMTP authentication (your email).
+
+***
+
+_**`smtpPassword`**_    (default = "")
+
+  Is the password for the SMTP authentication.
+
+***
+
+_**`to`**_
+
+  In this property we set the recipients of the e-mail updates (comma separated).
+
+_**NOTE:**_ If it is empty, invalid or null `sendMailUpdates` is considered false.
+
+##### Example
+`to=mymail@gmail.com,john@yahoo.com,foo@hotmail.com`
+
+***
+## Example configuration file for static variables.
+With these static properties Service Watcher is going to have at maximum 4 concurrent checks in parallel, max HTTP request timeout 1 second, max socket timeout interval 3 seconds and it will send e-mails to cool@gmail.com and anotherman@yahoo.com after every refresh containing a log of the results encrypted with TLS/SSL using googles SMTP server at smtp.gmail.com at port 465 using this account joghdoe@gmail.com with password ******.
+`
+#Static Parameters
+concurrentThreads=4
+httpResponseTimeout=1000
+socketDieInterval=3000
+
+#SMTP Parameters
+sendMailUpdates=true
+smtpHost=smtp.gmail.com
+smtpPort=465
+smtpUsername=joghdoe@gmail.com
+smtpPassword=******
+to=cool@gmail.com,anotherman@yahoo.com
+`
