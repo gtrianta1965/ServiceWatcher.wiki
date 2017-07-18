@@ -1,6 +1,6 @@
 ### Welcome to the ServiceWatcher wiki!
 
-[[https://github.com/gtrianta1965/ServiceWatcher/sw.png]]
+[[https://raw.githubusercontent.com/gtrianta1965/ServiceWatcher/master/sw.png]]
 
 ***
 ## What is _**ServiceWatcher Application**_ ?
