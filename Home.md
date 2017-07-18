@@ -12,6 +12,8 @@ if an http status responds successful message.
 There are several _types*_ of services that currently are supported by ServiceWatcher application such as:
   * HTTP
   * Database
+  * Socket
+  * LDAP
 
 The basic functionallity of the application is described below:  
 From a config.property file several links of services are uploaded to the application in order to check their  
