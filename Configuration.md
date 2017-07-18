@@ -21,7 +21,7 @@ _**`socketDieInterval`**_    (default = 5000 milliseconds)
 
 ***
 
-_**`sendMailUpdates`**_    (default = false)
+_**`sendMailUpdates`**_    (default = false, valid values true/false)
 
   If this property is `true`, it enables the send e-mail updates feature where Service Watcher sends an e-mail based on an HTML template named `report_template.html` witch includes a log of the results.
 
