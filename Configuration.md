@@ -65,7 +65,8 @@ _**NOTE:**_ If it is empty, invalid or null `sendMailUpdates` is considered fals
 ***
 ## Example configuration file for static variables.
 With these static properties Service Watcher is going to have at maximum 4 concurrent checks in parallel, max HTTP request timeout 1 second, max socket timeout interval 3 seconds and it will send e-mails to cool@gmail.com and anotherman@yahoo.com after every refresh containing a log of the results encrypted with TLS/SSL using googles SMTP server at smtp.gmail.com at port 465 using this account joghdoe@gmail.com with password ******.
-`
+
+```
 #Static Parameters
 concurrentThreads=4
 httpResponseTimeout=1000
@@ -78,4 +79,4 @@ smtpPort=465
 smtpUsername=joghdoe@gmail.com
 smtpPassword=******
 to=cool@gmail.com,anotherman@yahoo.com
-`
+```
