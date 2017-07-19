@@ -80,3 +80,28 @@ smtpUsername=joghdoe@gmail.com
 smtpPassword=******
 to=cool@gmail.com,anotherman@yahoo.com
 ```
+***
+## Service Parameters
+_**`url.X`**_ (e.g. url.1=http://...)  
+Is the url of the service, (.X) is the service number, in the properties file the services should be numbered.This (.X) follows all the Service Parameters.
+***
+_**`description.X`**_ (e.g. description.1=Server XXX.XXX.XX.XX)
+It is an extra field which describes the service.
+***
+_**`type.X`**_ (e.g. type.1=HTTP)
+Describes the type of the service . If it is an HTTP service , a DB service etc.
+***
+_**`group.X`**_ (e.g. group.3=XXXX)
+Groups the services in order to present them together at an alphabetical order.
+***
+_**`searchString.X`**_ (e.g. searchString.1=a)
+Searches the above string in the Http page and returns true if it is found so the test is successful or fail if it is not found.
+***
+Some services needs the fallowing fields in order to connect (e.g. DB services, LDAP services):
+ _**`username.X`**_ (e.g. username.1=admin)
+Is the username that is needed to connect.
+_**`password.X`**_ (e.g. password.1=0000a!)
+Is the password that is needed to connect.
+***
+
+ 
