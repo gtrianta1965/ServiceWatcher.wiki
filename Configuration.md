@@ -52,7 +52,7 @@ _**`smtpPassword`**_    (default = "")
   Is the password for the SMTP authentication.
 
 ***
-_**`auroRefreshIntervals`**_    (default = "")
+_**`auroRefreshIntervals`**_    (default = "1,2,3" which means every 1, 2 or 3 minutes)
  
  Set the interval for the auto-refresh button.
 
