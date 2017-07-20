@@ -8,6 +8,12 @@ _**`concurrentThreads`**_    (default = 5)
   Is the number of concurrent service checks that can run at the same time while Service Watcher is running.
 
 ***
+**`smtpSendMailOnSuccess`**_ (default = false)
+  If it is true sends mail for every refresh.If it is false sends mail if at least one test failed. 
+***
+**`mtpSendActivityEmailInterval`**(default = 200ms)
+This checks every 200ms if a mail could be send.
+***
 
 _**`httpResponseTimeout`**_    (default = 5000 milliseconds)
 
