@@ -15,6 +15,12 @@ _**`httpResponseTimeout`**_    (default = 5000 milliseconds)
 
 ***
 
+_**`ldapResponseTimeout`**_    (default = 5000 milliseconds)
+
+  Is the timeout interval for all LDAP requests (in milliseconds), if this interval has passed since the LDAP request has been send the service is marked as failed.
+
+***
+
 _**`socketDieInterval`**_    (default = 5000 milliseconds)
 
   Is the timeout interval for all socket binds (in milliseconds), if this interval has passed since the socket bind request has been send the service is marked as failed.
