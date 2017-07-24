@@ -11,7 +11,7 @@ _**`concurrentThreads`**_    (default = 5)
 **`smtpSendMailOnSuccess`**_ (default = false)
   If it is true sends mail for every refresh.If it is false sends mail if at least one test failed. 
 ***
-**`mtpSendActivityEmailInterval`**(default = 200ms)
+**`smtpSendActivityEmailInterval`**(default = 200ms)
 This checks every 200ms if a mail could be send.
 ***
 
