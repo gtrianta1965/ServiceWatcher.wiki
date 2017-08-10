@@ -115,10 +115,18 @@ _**`searchString.X`**_ (e.g. searchString.1=a)
 Searches the above string in the Http page and returns true if it is found so the test is successful or fail if it is not found.
 ***
 Some services needs the fallowing fields in order to connect (e.g. DB services, LDAP services):
+
  _**`username.X`**_ (e.g. username.1=admin)
 Is the username that is needed to connect.
 _**`password.X`**_ (e.g. password.1=0000a!)
 Is the password that is needed to connect.
 ***
+_**`retries.X = retries_number `**_ (e.g. retries.1=3)
+Sets a number of an instant auto-refresh series in order to determine that the service is down. 
+***
+_**`query.X = query `**_ (e.g. query.1 = Select*)
+This parameter could be established only in DB connections.   
+***
+
 
  
