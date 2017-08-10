@@ -125,7 +125,7 @@ _**`retries.X = retries_number `**_ (e.g. retries.1=3)
 Sets a number of an instant auto-refresh series in order to determine that the service is down. 
 ***
 _**`query.X = query `**_ (e.g. query.31=select count(*) from APPLICATION_PARAMETERS)
-This parameter could be established only in DB connections.   
+This parameter could be established only in DB connections extending the capability to execute a query and decide it's success or failure according to the results of the query.   
 ***
 
 
