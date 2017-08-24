@@ -12,6 +12,11 @@ _**`-encrypt `**_
 If a configuration file has been loaded with the -conf command , the -encrypt obfuscates the selected file.Otherwise the default file is selected, as a result the -ecrypt obfuscates this file.
 
 ***
+_**`-debug `**_ 
+
+Presents the bug messages from the logger on the command line prompt.
+
+***
 _**`-help `**_
 
 Presents all the available command line commands with a small description for each one of them.
