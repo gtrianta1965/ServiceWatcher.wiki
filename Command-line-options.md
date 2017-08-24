@@ -8,6 +8,8 @@ Loads the configuration file from the command line. If more than one file.proper
 
 Example:
     sw -conf:c:\config\uat-config.properties 
+Example (linux)
+    sw -conf:/home/config/uat-config.properties
 
 ***
 _**`-encrypt `**_ 
