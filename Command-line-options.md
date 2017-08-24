@@ -1,7 +1,7 @@
 # Command line options
 
 _**`-conf `**_ 
--conf:<configuration path>
+-conf:\<configuration path>
 
 
 Loads the configuration file from the command line. If more than one file.properties needs to be loaded -conf command can be repeated. Every time -conf:file.properties is added the context of the file is merged with the others and loaded. In the above occasion the static parameters are determined by the first loaded property file.   
