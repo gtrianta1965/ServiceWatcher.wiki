@@ -1,0 +1,23 @@
+# Starting ServiceWatcher with GUI
+## From linux or Windows
+Servicewatcher starts by executing on the command prompt the sw.sh file on linux. On windows the execution file is sw.bat .
+
+_**`./sw.sh (or) sw.bat`**_ The GUI will appear on screen.
+
+***
+
+## Refresh
+When the refresh button is pressed ServiceWatcher starts the process to check the availability of all the services. While the application status is Running the Refresh button is disabled. In an autorefresh mode the button is disabled only when the application is Running. As a result the user could execute the refresh process manually before the next refresh if needed. 
+
+***
+## Exit 
+The exit button terminates the application and it exits the programme.
+
+***
+## Add File
+A new configuration file could be loaded in service Watcher selected from the local directories application by clicking the add file button.  
+
+***
+## Auto-Refresh check box
+Auto refresh check box runs the Refresh process after a preferred time. Service watcher counts the time in minutes and already contains in a drop down menu next to the check box some default values (1 ,2 ,3). When the check box is enabled the drop down menu is disabled, so the auto refresh value should be chosen before enabling the auto refresh check box.     
+      
