@@ -6,8 +6,10 @@ _**`-conf `**_
 
 Loads the configuration file from the command line. If more than one file.properties needs to be loaded -conf command can be repeated. Every time -conf:file.properties is added the context of the file is merged with the others and loaded. In the above occasion the static parameters are determined by the first loaded property file.  
 
-Example (Windows):sw -conf:c:\config\uat-config.properties 
-Example (linux): ./sw.sh -conf:/home/config/uat-config.properties
+Example (Windows)
+`sw -conf:c:\config\uat-config.properties `
+Example (linux):
+`./sw.sh -conf:/home/config/uat-config.properties`
 
 ***
 _**`-encrypt `**_ 
