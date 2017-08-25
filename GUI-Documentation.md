@@ -16,6 +16,7 @@ When the refresh button is pressed ServiceWatcher starts the process to check th
 A new configuration file could be loaded in service Watcher selected from the local directories application by clicking the add file button.
 
 1.Push Add File button in order to choose a file from local directories.
+[[https://github.com/gtrianta1965/ServiceWatcher/wiki/images/Addfilebut.png]]
 
 2.Select the preferred configuration.properties file.  
 [[https://github.com/gtrianta1965/ServiceWatcher/wiki/images/selectpropFile1.png]]
