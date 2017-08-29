@@ -5,6 +5,8 @@
 ***
 ## What is _**ServiceWatcher Application**_ ?
 
+<p align="center">
+
 The purpose of ServiceWatcher application v1.0 is to check status of different types of services.  
 ServiceWatcher does this by checking the status of each service, if a connection is succesfull or  
 if an http status responds successful message. 
@@ -28,6 +30,8 @@ In order to check the status of services listed in the ServiceWatcher applicatio
 the _Refresh button_. For successful check the status must be _success_, otherwise specific service-wise  
 error message is declared.  
 By pushing the _Exit button_, the application terminates.
+
+
 
 _*soon more will be added._
   
