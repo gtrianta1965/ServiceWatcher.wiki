@@ -1,4 +1,8 @@
+<div align="center">
+
 # Command line options
+
+</div>
 
 _**`-conf `**_ 
 -conf:\<configuration path>
