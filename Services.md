@@ -8,4 +8,4 @@ The following table summarizes all the services that are currently supported by 
 | SOCKET   |
 | SFTP     |
 | SSH      |
-| SHELL SERVICE |
+| SHELL    |
