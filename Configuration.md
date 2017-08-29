@@ -1,4 +1,9 @@
+<div align="center">
+
 # Configuration Intro
+
+</div>
+
 Service Watcher reads all the configuration from a property file. The property file contains all the services that Service Watcher will monitor as well as other parameters that are essential for the overall functionality of the program. In the following table you can find all the supported parameters that can be set in the property file.
 
 ***
