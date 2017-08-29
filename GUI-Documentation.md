@@ -1,4 +1,9 @@
+<div align="center">
+
 # Starting ServiceWatcher with GUI
+
+</div>
+
 ## From linux or Windows
 Servicewatcher starts by executing on the command prompt the sw.sh file on linux. On windows the execution file is sw.bat .
 
