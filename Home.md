@@ -26,11 +26,11 @@ From a config.property file several links of services are uploaded to the applic
 status. The start screen presents the loaded link in the url colum while additional information for the links  
 are presented in the Description column. In column Type, user can recognize the type of services that will  
 be tested.
-
+<div align="left">
 In order to check the status of services listed in the ServiceWatcher application user has simply to push  
 the _Refresh button_. For successful check the status must be _success_, otherwise specific service-wise  
 error message is declared.  
 By pushing the _Exit button_, the application terminates.
-
+</div>
 _*soon more will be added._
   
