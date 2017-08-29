@@ -20,7 +20,7 @@ _**`./deploy.sh <path> `**_
    * \<path>/ServiceWatcher/target/lib
  * Finally inserts all the needed files in order to run the programme.
 
-\<path>
+<path>
    └── ServiceWatcher # run scripts, *.properties files, sw.log and email template.
         └── target # ServiceWatcher compiled jar file.
              └── lib # all dependencies are located here.
