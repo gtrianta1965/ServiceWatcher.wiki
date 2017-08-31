@@ -37,5 +37,5 @@ error message is declared.
 By pushing the _Exit button_, the application terminates.
 </div>
 <br/>
-_*soon more will be added.*_
-  
+
+_**soon more will be added.**_  
